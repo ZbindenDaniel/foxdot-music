@@ -1,3 +1,5 @@
+Quarks.uninstall("FoxDot")
+
 Quarks.install("FoxDot")
 
 FoxDot.start;
