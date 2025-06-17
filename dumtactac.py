@@ -8,7 +8,8 @@ cc = [[0,1],[1,0],[0,1],[1,0],[1,0],[0,1]]
 dd = PBeat("X  X    X  X    X  X            ")
 p0 >> sitar(0,oct=(5,6,7,[7,8]), dur=2, sus=1,delay=.5, amp=.4, room=2).after(8,'stop')
 p1 >> sitar(cc,oct=(5,6,7,[7,8]),delay=8, dur=dd, sus=1, amp=.4,room=2, mix=(.1,.2))
-d0 >> play("(.XX.)(..X.).X(...k)O..",delay=12, amp=.3)
+
+p0 >> play("(.XX.)(..X.).X(...k)O..",delay=12, amp=.3, room=4,echo=var([1/16,0],[4,12]), echotime=4)
 
 d2 >> play("(sS.)", dur=dd, amp=.5)
 d4 >> play("(..k).(...k).(k.).(....k).", amp=.3)
