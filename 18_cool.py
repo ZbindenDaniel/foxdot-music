@@ -1,12 +1,12 @@
 print(Player.get_attributes())
 
-p1 >> play("mP", dur =PDur(7,8), echo=var([0,0,0.75,0],16), tremolo=linvar([0,1],32), swell=var([0,.25],[40,8]) )
+p1 >> play("mP", dur =PDur(7,8), echo=var([0,0,0.75,0],16), tremolo=linvar([0,1],32), swell=var([0,.25],[40,8]) ).stop()
 
-p3 >> play("..XX", dur =PDur(7,8))
+p3 >> play("..XX", dur =PDur(7,8), amp=.3).stop()
  
 c = [4,5,6,3,0]
 d = P[2,1,1,2,rest(2)]
-p4 >> space(c,dur=d,oct=(4,3,5), sus=2.5).every([1,2,3,4], 'stutter',3).stop()
+p4 >> space(c,dur=d,oct=(4,3,5), sus=2.5, amp=.1).every([1,2,3,4], 'stutter',3)#.stop()
 
 p5 >>  (dur=.5, amp=.2).follow(p4)
 
@@ -33,7 +33,6 @@ p3 >> space(m, dur=.25, amp=linvar([0,.6],180), chop=linvar([0,3],360), lpf=1000
 
 m1 >> karp([1,2,3],amp=.6,dur=.25, echo=.5)
 
-
 Scale.default = 'majorPentatonic'
 
 print(SynthDefs)
@@ -47,7 +46,7 @@ p1 >> snick(m, dur=1, amp=.4).every(4, 'stutter',var([2,4]))
 
 p2 >> star(dur=4, sus=4, echo=16, echotime=8, amp=.2,room=1, mix=.1).follow(p1)
 
-p3 >> squish(dur=[2,4], echo=2, echotime=4, room=1, delay=[0,2], sus=2, amp=.3)
+p3 >> squish(dur=[2,4], echo=2, echotime=4, room=1, delay=[0,2], sus=2, amp=.2)
 
 p3 >> squish(dur=.5, echo=2, echotime=4, room=1, delay=0, sus=2, amp=.3)
 
