@@ -2,7 +2,13 @@ Quarks.uninstall("FoxDot")
 
 Quarks.install("FoxDot")
 
+
+
+//foxdot-env\Scripts\activate
+
+//CTRL + B
 FoxDot.start;
+
 
 FoxDot.stop
 
